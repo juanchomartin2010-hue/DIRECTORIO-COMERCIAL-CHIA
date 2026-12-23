@@ -1,0 +1,21 @@
+# Dependencias (se reinstalan con npm install)
+node_modules/
+**/node_modules/
+
+# Archivos de Expo y compilaciones
+.expo/
+**/.expo/
+dist/
+web-build/
+
+# Base de datos local SQLite (cada PC genera la suya al iniciar)
+backend/data/
+*.db
+*.db-shm
+*.db-wal
+
+# Variables de entorno y logs
+.env
+.env.local
+npm-debug.log*
+*.log
